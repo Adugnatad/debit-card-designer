@@ -15,9 +15,11 @@ spec:
       labels:
         app: myapp
     spec:
+      imagePullSecrets:
+        - name: regcred
       containers:
         - name: web
-          image: myapp:1.0.0
+          image: ghcr.io/adugnatad/debit-card-designer:initial
           imagePullPolicy: IfNotPresent
           envFrom:
             - configMapRef:

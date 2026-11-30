@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: debit-card-designer
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Adugnatad/debit-card-designer.git
+    targetRevision: dev
+    path: k8s # folder with kustomization.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  syncPolicy:
+    automated:
+      prune: true # delete resources removed from git
+      selfHeal: true # revert manual changes made with kubectl
+  ignoreDifferences:
+    - group: apps
+      kind: Deployment
+      jsonPointers:
+        - /spec/replicas # let the HPA control replica count
