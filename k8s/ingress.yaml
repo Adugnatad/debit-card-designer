@@ -1,16 +1,16 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: myapp
+  name: debit-card-designer
 spec:
   ingressClassName: traefik
   rules:
-    - host: https://mycard.coopbankoromiasc.com/ # your domain, or remove `host:` to match any
+    - host: mycard.coopbankoromiasc.com # your domain, or remove `host:` to match any
       http:
         paths:
           - path: /
             pathType: Prefix
             backend:
               service:
-                name: myapp
+                name: debit-card-designer
                 port: { number: 80 }

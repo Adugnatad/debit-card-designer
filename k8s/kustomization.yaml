@@ -6,5 +6,5 @@ resources:
   - service.yaml
   - ingress.yaml
 images:
-  - name: ghcr.io/Adugnatad/myapp
-    newTag: "latest" # CI overwrites this on every release
+  - name: ghcr.io/Adugnatad/debit-card-designer
+    newTag: "initial" # CI overwrites this on every release
