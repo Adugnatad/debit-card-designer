@@ -20,7 +20,7 @@ export function HeroSection() {
 
             <h1 className="text-4xl md:text-5xl font-bold  mb-4">
               Get Your
-              <span className="text-[#e6b526]"> Custom Visa </span>
+              <span className="text-[#006241]"> Custom Visa </span>
               Debit Card
             </h1>
             <p className="text-lg text-gray-700 mb-6">
