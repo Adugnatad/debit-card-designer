@@ -19,7 +19,7 @@ spec:
         - name: regcred
       containers:
         - name: web
-          image: ghcr.io/adugnatad/debit-card-designer:3b343639240e73df92ff603ad8c44f9d3e531ea0
+          image: ghcr.io/adugnatad/debit-card-designer:847d4dd063ee2f2750b2d8e60f8e3368fd9af128
           imagePullPolicy: IfNotPresent
           envFrom:
             - configMapRef:
